@@ -1,0 +1,343 @@
+[
+  {
+    "id": 1,
+    "ticker": "QQQ",
+    "signal_datetime": "2025-08-11T12:00:00Z",
+    "short_term": {
+      "timeframe": "1-5 days",
+      "stance": "SHORT",
+      "entry_zone": [
+        577,
+        580
+      ],
+      "targets": [
+        571,
+        568
+      ],
+      "stop": 583,
+      "confidence": 0.7,
+      "comment": "Цена на верхней границе, движение вверх шло без передышки — ожидаю короткую волну снижения."
+    },
+    "mid_term": {
+      "timeframe": "1-4 weeks",
+      "stance": "WAIT",
+      "entry_zone": null,
+      "targets": null,
+      "stop": null,
+      "confidence": 0.62,
+      "comment": "После резкого роста часто идёт выравнивание. Жду, удержат ли продавцы контроль ниже 570."
+    },
+    "long_term": {
+      "timeframe": "1-6 months",
+      "stance": "SHORT",
+      "entry_zone": [
+        574,
+        578
+      ],
+      "targets": [
+        520
+      ],
+      "stop": 588,
+      "confidence": 0.78,
+      "comment": "Долгий односторонний рост у верхней границы. Базовый сценарий — движение к сильной поддержке в районе 520."
+    },
+    "next_check": "2025-08-18",
+    "cancel_conditions": [
+      "Закрепление выше 585",
+      "Мощный рост на объёмах"
+    ]
+  },
+  {
+    "id": 2,
+    "ticker": "AAPL",
+    "signal_datetime": "2025-08-11T12:05:00Z",
+    "short_term": {
+      "timeframe": "1-5 days",
+      "stance": "BUY",
+      "entry_zone": [
+        188,
+        190
+      ],
+      "targets": [
+        195,
+        198
+      ],
+      "stop": 186,
+      "confidence": 0.65,
+      "comment": "Цена спустилась к области, где раньше быстро появлялся спрос. Планирую взять отскок в сторону общего движения."
+    },
+    "mid_term": {
+      "timeframe": "1-4 weeks",
+      "stance": "WAIT",
+      "entry_zone": null,
+      "targets": null,
+      "stop": null,
+      "confidence": 0.57,
+      "comment": "Apple может уйти в бок. Нужны признаки активных покупок, чтобы входить увереннее."
+    },
+    "long_term": {
+      "timeframe": "1-6 months",
+      "stance": "BUY",
+      "entry_zone": [
+        180,
+        185
+      ],
+      "targets": [
+        205,
+        210
+      ],
+      "stop": 178,
+      "confidence": 0.75,
+      "comment": "Исторически в этой зоне появлялись долгосрочные покупатели. Ожидаю рост к верхним границам диапазона."
+    },
+    "next_check": "2025-08-18",
+    "cancel_conditions": [
+      "Закрепление ниже 178",
+      "Сильный импульс вниз с объёмами"
+    ]
+  },
+  {
+    "id": 3,
+    "ticker": "TSLA",
+    "signal_datetime": "2025-08-11T12:10:00Z",
+    "short_term": {
+      "timeframe": "1-5 days",
+      "stance": "SHORT",
+      "entry_zone": [
+        345,
+        350
+      ],
+      "targets": [
+        330,
+        320
+      ],
+      "stop": 355,
+      "confidence": 0.6,
+      "comment": "Подъём к верхней границе потерял темп. Если начнётся фиксация, снижение будет быстрым."
+    },
+    "mid_term": {
+      "timeframe": "1-4 weeks",
+      "stance": "WAIT",
+      "entry_zone": null,
+      "targets": null,
+      "stop": null,
+      "confidence": 0.52,
+      "comment": "В зоне 330 возможен как новый рост, так и падение. Жду подтверждения."
+    },
+    "long_term": {
+      "timeframe": "1-6 months",
+      "stance": "BUY",
+      "entry_zone": [
+        310,
+        320
+      ],
+      "targets": [
+        360,
+        380
+      ],
+      "stop": 300,
+      "confidence": 0.72,
+      "comment": "При подходе в этот диапазон рынок часто находил поддержку. Потенциал/риск выглядит привлекательно."
+    },
+    "next_check": "2025-08-18",
+    "cancel_conditions": [
+      "Закрепление ниже 300",
+      "Резкий медвежий импульс с объёмами"
+    ]
+  },
+  {
+    "id": 4,
+    "ticker": "AMD",
+    "signal_datetime": "2025-08-11T12:12:00Z",
+    "short_term": {
+      "timeframe": "1-5 days",
+      "stance": "SHORT",
+      "entry_zone": [
+        101,
+        103
+      ],
+      "targets": [
+        98,
+        96
+      ],
+      "stop": 105,
+      "confidence": 0.68,
+      "comment": "Цена поднимается к области, где раньше начинались откаты. Рост без пауз — риск коррекции выше нормы."
+    },
+    "mid_term": {
+      "timeframe": "1-4 weeks",
+      "stance": "WAIT",
+      "entry_zone": null,
+      "targets": null,
+      "stop": null,
+      "confidence": 0.6,
+      "comment": "Хочу увидеть закрепление ниже 98, чтобы подтвердить контроль продавцов."
+    },
+    "long_term": {
+      "timeframe": "1-6 months",
+      "stance": "BUY",
+      "entry_zone": [
+        92,
+        94
+      ],
+      "targets": [
+        110,
+        115
+      ],
+      "stop": 90,
+      "confidence": 0.77,
+      "comment": "Область, где часто стартовали крупные движения вверх. Ожидаю появление крупного спроса."
+    },
+    "next_check": "2025-08-18",
+    "cancel_conditions": [
+      "Закрепление выше 105",
+      "Импульсный пробой верхней границы"
+    ]
+  },
+  {
+    "id": 5,
+    "ticker": "NVDA",
+    "signal_datetime": "2025-08-11T12:15:00Z",
+    "short_term": {
+      "timeframe": "1-5 days",
+      "stance": "SHORT",
+      "entry_zone": [
+        423,
+        428
+      ],
+      "targets": [
+        415,
+        410
+      ],
+      "stop": 431,
+      "confidence": 0.66,
+      "comment": "Цена вблизи максимума без явного прогресса. Если начнётся фиксация, снизу цели достижимы быстро."
+    },
+    "mid_term": {
+      "timeframe": "1-4 weeks",
+      "stance": "WAIT",
+      "entry_zone": null,
+      "targets": null,
+      "stop": null,
+      "confidence": 0.58,
+      "comment": "Отслеживаю реакцию в районе 410 — от неё зависит продолжение."
+    },
+    "long_term": {
+      "timeframe": "1-6 months",
+      "stance": "BUY",
+      "entry_zone": [
+        390,
+        400
+      ],
+      "targets": [
+        440,
+        460
+      ],
+      "stop": 385,
+      "confidence": 0.74,
+      "comment": "Зона, где обычно появлялся долгосрочный спрос. Жду разворот при затяжном снижении."
+    },
+    "next_check": "2025-08-18",
+    "cancel_conditions": [
+      "Закрепление ниже 385",
+      "Сильные продажи на новости против идеи"
+    ]
+  },
+  {
+    "id": 6,
+    "ticker": "BTCUSD",
+    "signal_datetime": "2025-08-11T12:18:00Z",
+    "short_term": {
+      "timeframe": "1-5 days",
+      "stance": "SHORT",
+      "entry_zone": [
+        35200,
+        35800
+      ],
+      "targets": [
+        34200,
+        33500
+      ],
+      "stop": 36200,
+      "confidence": 0.65,
+      "comment": "Подъём без коррекций часто сменяется волной вниз. Жду тест ближайшей поддержки."
+    },
+    "mid_term": {
+      "timeframe": "1-4 weeks",
+      "stance": "WAIT",
+      "entry_zone": null,
+      "targets": null,
+      "stop": null,
+      "confidence": 0.6,
+      "comment": "Слежу за реакцией в районе 33500 — оттуда может начаться новый импульс или углубление."
+    },
+    "long_term": {
+      "timeframe": "1-6 months",
+      "stance": "BUY",
+      "entry_zone": [
+        30500,
+        31500
+      ],
+      "targets": [
+        38000,
+        40000
+      ],
+      "stop": 29800,
+      "confidence": 0.76,
+      "comment": "В этом диапазоне рынок обычно находил крупный спрос. Длительное снижение сюда без передышек усиливает шанс разворота."
+    },
+    "next_check": "2025-08-18",
+    "cancel_conditions": [
+      "Пробой ниже 29800 и закрепление",
+      "Негативные макро-сюрпризы с широким распродажным импульсом"
+    ]
+  },
+  {
+    "id": 7,
+    "ticker": "SPY",
+    "signal_datetime": "2025-08-11T12:20:00Z",
+    "short_term": {
+      "timeframe": "1-5 days",
+      "stance": "SHORT",
+      "entry_zone": [
+        452,
+        455
+      ],
+      "targets": [
+        447,
+        445
+      ],
+      "stop": 457,
+      "confidence": 0.67,
+      "comment": "Цена у верхней границы диапазона. Движение вверх без пауз часто ведёт к коррекции."
+    },
+    "mid_term": {
+      "timeframe": "1-4 weeks",
+      "stance": "WAIT",
+      "entry_zone": null,
+      "targets": null,
+      "stop": null,
+      "confidence": 0.59,
+      "comment": "Жду закрепления ниже 447 — это подтвердит разворот к поддержке."
+    },
+    "long_term": {
+      "timeframe": "1-6 months",
+      "stance": "SHORT",
+      "entry_zone": [
+        450,
+        455
+      ],
+      "targets": [
+        420
+      ],
+      "stop": 460,
+      "confidence": 0.78,
+      "comment": "Продолжительный рост вывел цену к области, где в прошлом начинались затяжные коррекции. Ожидаю движение к сильной поддержке около 420."
+    },
+    "next_check": "2025-08-18",
+    "cancel_conditions": [
+      "Закрепление выше 460",
+      "Мощный бычий импульс с расширением спрэда"
+    ]
+  }
+]
